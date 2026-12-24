@@ -186,23 +186,6 @@ GramNet-BD demonstrates the design and implementation of a centralized multi-sit
 
 Through VLAN segmentation, dynamic routing, WAN connectivity, and centralized server services, the project provides a practical demonstration of enterprise networking concepts using Cisco Packet Tracer.
 
-## Repository Structure
-
-```text
-GramNet-BD/
-│
-├── README.md
-├── GramNet-BD.pkt
-│
-├── Documentation/
-│   └── GramNet-BD-Lab-Report.pdf
-│
-└── Screenshots/
-    ├── topology.png
-    ├── vlan-configuration.png
-    ├── server-configuration.png
-    └── connectivity-tests.png
-```
 
 ## Author
 
